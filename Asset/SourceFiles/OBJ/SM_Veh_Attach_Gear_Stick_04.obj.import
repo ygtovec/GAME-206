@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bunrsqpp3xxir"
+path="res://.godot/imported/SM_Veh_Attach_Gear_Stick_04.obj-5753118a0466b729a71440a1086fcb11.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Attach_Gear_Stick_04.obj-5753118a0466b729a71440a1086fcb11.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Attach_Gear_Stick_04.obj"
+dest_files=["res://.godot/imported/SM_Veh_Attach_Gear_Stick_04.obj-5753118a0466b729a71440a1086fcb11.mesh", "res://.godot/imported/SM_Veh_Attach_Gear_Stick_04.obj-5753118a0466b729a71440a1086fcb11.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cgcb0ntea5hsb"
+path="res://.godot/imported/SM_Veh_Sports_01_Fenders_03.obj-4f546ce72daaf0914b78cc3f20553359.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Sports_01_Fenders_03.obj-4f546ce72daaf0914b78cc3f20553359.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Sports_01_Fenders_03.obj"
+dest_files=["res://.godot/imported/SM_Veh_Sports_01_Fenders_03.obj-4f546ce72daaf0914b78cc3f20553359.mesh", "res://.godot/imported/SM_Veh_Sports_01_Fenders_03.obj-4f546ce72daaf0914b78cc3f20553359.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

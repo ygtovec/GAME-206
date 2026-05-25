@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://510dmhmof4ro"
+path="res://.godot/imported/SM_Veh_Motorbike_01_Fuel_Tank_03.obj-4bb00cac5f3ab0dd5e781ea3e07e2930.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Motorbike_01_Fuel_Tank_03.obj-4bb00cac5f3ab0dd5e781ea3e07e2930.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Motorbike_01_Fuel_Tank_03.obj"
+dest_files=["res://.godot/imported/SM_Veh_Motorbike_01_Fuel_Tank_03.obj-4bb00cac5f3ab0dd5e781ea3e07e2930.mesh", "res://.godot/imported/SM_Veh_Motorbike_01_Fuel_Tank_03.obj-4bb00cac5f3ab0dd5e781ea3e07e2930.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

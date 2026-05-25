@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://m6s2ignskax"
+path="res://.godot/imported/SM_Veh_Ute_01_Ligh_Covers_01_Rear.obj-d4028eddb9fda8bc0807f50c72f6977d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Ute_01_Ligh_Covers_01_Rear.obj-d4028eddb9fda8bc0807f50c72f6977d.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Ute_01_Ligh_Covers_01_Rear.obj"
+dest_files=["res://.godot/imported/SM_Veh_Ute_01_Ligh_Covers_01_Rear.obj-d4028eddb9fda8bc0807f50c72f6977d.mesh", "res://.godot/imported/SM_Veh_Ute_01_Ligh_Covers_01_Rear.obj-d4028eddb9fda8bc0807f50c72f6977d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

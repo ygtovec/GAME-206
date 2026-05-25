@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7mm4b41k4bdr"
+path="res://.godot/imported/SM_Veh_Attach_Steering_Wheel_02.obj-fb8ac36942b6b2b295a5af7b1dbf8bdd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Attach_Steering_Wheel_02.obj-fb8ac36942b6b2b295a5af7b1dbf8bdd.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Attach_Steering_Wheel_02.obj"
+dest_files=["res://.godot/imported/SM_Veh_Attach_Steering_Wheel_02.obj-fb8ac36942b6b2b295a5af7b1dbf8bdd.mesh", "res://.godot/imported/SM_Veh_Attach_Steering_Wheel_02.obj-fb8ac36942b6b2b295a5af7b1dbf8bdd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

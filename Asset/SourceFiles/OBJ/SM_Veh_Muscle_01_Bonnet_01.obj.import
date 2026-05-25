@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://baccxvax74e6l"
+path="res://.godot/imported/SM_Veh_Muscle_01_Bonnet_01.obj-fe35290da390ea30c0c07ff9b5d30a19.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Muscle_01_Bonnet_01.obj-fe35290da390ea30c0c07ff9b5d30a19.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Muscle_01_Bonnet_01.obj"
+dest_files=["res://.godot/imported/SM_Veh_Muscle_01_Bonnet_01.obj-fe35290da390ea30c0c07ff9b5d30a19.mesh", "res://.godot/imported/SM_Veh_Muscle_01_Bonnet_01.obj-fe35290da390ea30c0c07ff9b5d30a19.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

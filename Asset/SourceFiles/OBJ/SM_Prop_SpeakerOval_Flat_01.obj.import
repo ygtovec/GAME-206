@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bv8dracgxlp5c"
+path="res://.godot/imported/SM_Prop_SpeakerOval_Flat_01.obj-7edbec778d200853c142a3dc5b422376.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Prop_SpeakerOval_Flat_01.obj-7edbec778d200853c142a3dc5b422376.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Prop_SpeakerOval_Flat_01.obj"
+dest_files=["res://.godot/imported/SM_Prop_SpeakerOval_Flat_01.obj-7edbec778d200853c142a3dc5b422376.mesh", "res://.godot/imported/SM_Prop_SpeakerOval_Flat_01.obj-7edbec778d200853c142a3dc5b422376.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

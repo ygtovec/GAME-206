@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bsjd5e5sfso6d"
+path="res://.godot/imported/SM_Veh_Sedan_01_Front_Bumper_01.obj-ddf0a48d4b62802be6b9890a1aabbe49.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Sedan_01_Front_Bumper_01.obj-ddf0a48d4b62802be6b9890a1aabbe49.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Sedan_01_Front_Bumper_01.obj"
+dest_files=["res://.godot/imported/SM_Veh_Sedan_01_Front_Bumper_01.obj-ddf0a48d4b62802be6b9890a1aabbe49.mesh", "res://.godot/imported/SM_Veh_Sedan_01_Front_Bumper_01.obj-ddf0a48d4b62802be6b9890a1aabbe49.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

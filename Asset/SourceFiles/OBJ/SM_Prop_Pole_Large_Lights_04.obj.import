@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cx8qgenqc4v8x"
+path="res://.godot/imported/SM_Prop_Pole_Large_Lights_04.obj-14fd83c2e50e85acb8f434835a282799.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Prop_Pole_Large_Lights_04.obj-14fd83c2e50e85acb8f434835a282799.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Prop_Pole_Large_Lights_04.obj"
+dest_files=["res://.godot/imported/SM_Prop_Pole_Large_Lights_04.obj-14fd83c2e50e85acb8f434835a282799.mesh", "res://.godot/imported/SM_Prop_Pole_Large_Lights_04.obj-14fd83c2e50e85acb8f434835a282799.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

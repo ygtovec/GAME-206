@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d36bkph4x6mur"
+path="res://.godot/imported/SM_Veh_Truck_01_Undercarriage_03.obj-db56b3e3e86c45c92b960af621197f8d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Veh_Truck_01_Undercarriage_03.obj-db56b3e3e86c45c92b960af621197f8d.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Veh_Truck_01_Undercarriage_03.obj"
+dest_files=["res://.godot/imported/SM_Veh_Truck_01_Undercarriage_03.obj-db56b3e3e86c45c92b960af621197f8d.mesh", "res://.godot/imported/SM_Veh_Truck_01_Undercarriage_03.obj-db56b3e3e86c45c92b960af621197f8d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

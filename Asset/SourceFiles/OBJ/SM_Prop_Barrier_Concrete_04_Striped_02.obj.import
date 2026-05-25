@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cajy8i6fcackm"
+path="res://.godot/imported/SM_Prop_Barrier_Concrete_04_Striped_02.obj-a2c3c0fd5054229e8ec6fa8c1c972a3f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Prop_Barrier_Concrete_04_Striped_02.obj-a2c3c0fd5054229e8ec6fa8c1c972a3f.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Prop_Barrier_Concrete_04_Striped_02.obj"
+dest_files=["res://.godot/imported/SM_Prop_Barrier_Concrete_04_Striped_02.obj-a2c3c0fd5054229e8ec6fa8c1c972a3f.mesh", "res://.godot/imported/SM_Prop_Barrier_Concrete_04_Striped_02.obj-a2c3c0fd5054229e8ec6fa8c1c972a3f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

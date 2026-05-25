@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c1qm74hed1rkc"
+path="res://.godot/imported/SM_Prop_GasCan_02.obj-4451ddc05bceb997d368b6b6e7ea52ce.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Prop_GasCan_02.obj-4451ddc05bceb997d368b6b6e7ea52ce.mesh"]
+
+source_file="res://Asset/SourceFiles/OBJ/SM_Prop_GasCan_02.obj"
+dest_files=["res://.godot/imported/SM_Prop_GasCan_02.obj-4451ddc05bceb997d368b6b6e7ea52ce.mesh", "res://.godot/imported/SM_Prop_GasCan_02.obj-4451ddc05bceb997d368b6b6e7ea52ce.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
