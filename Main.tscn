@@ -42,6 +42,7 @@
 [ext_resource type="PackedScene" uid="uid://eypk1lc234gw" path="res://Asset/SourceFiles/FBX/Veh/SK_Veh_Preset_Sports_02.fbx" id="38_ytdkf"]
 [ext_resource type="PackedScene" uid="uid://c68rj36oopxiv" path="res://Asset/SourceFiles/FBX/Veh/SK_Veh_Preset_Sports_03.fbx" id="39_0a21m"]
 [ext_resource type="PackedScene" uid="uid://cs6ex6x1wt67x" path="res://Asset/SourceFiles/FBX/Veh/SK_Veh_Preset_Sports_04.fbx" id="40_wnkxs"]
+[ext_resource type="PackedScene" uid="uid://c8hlcc2bjg4q7" path="res://car.tscn" id="43_jt61w"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_he5vq"]
 resource_name = "Mat_PolygonStreetRacer_01_A"
@@ -21132,6 +21133,9 @@ albedo_texture = ExtResource("22_4bst2")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0a21m"]
 albedo_texture = ExtResource("22_4bst2")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jt61w"]
+size = Vector3(345.9016, 1, 255.73694)
 
 [node name="Node3D" type="Node3D" unique_id=149173090]
 
@@ -60500,34 +60504,43 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -119.728966, 0, -109.22129)
 [node name="SK_Veh_Preset_Sports_04" parent="." unique_id=241087693 instance=ExtResource("40_wnkxs")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -124.75312, 0, -109.67252)
 
-[node name="SK_Veh_Preset_Sports_04" parent="SK_Veh_Preset_Sports_04" index="0" unique_id=1100893910]
+[node name="SK_Veh_Preset_Sports_04" parent="SK_Veh_Preset_Sports_04" index="0" unique_id=397266926]
 material_override = SubResource("StandardMaterial3D_mplfx")
 
-[node name="SK_Veh_Sports_04_Boot_01" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="1" unique_id=512992051]
+[node name="SK_Veh_Sports_04_Boot_01" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="1" unique_id=859673458]
 material_override = SubResource("StandardMaterial3D_gyych")
 
-[node name="SK_Veh_Sports_04_Spoiler_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Boot_01" index="0" unique_id=679096819]
+[node name="SK_Veh_Sports_04_Spoiler_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Boot_01" index="0" unique_id=419165077]
 material_override = SubResource("StandardMaterial3D_xncey")
 
-[node name="SK_Veh_Sports_04_Door_L" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="2" unique_id=59209940]
+[node name="SK_Veh_Sports_04_Door_L" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="2" unique_id=1089134546]
 material_override = SubResource("StandardMaterial3D_skfvt")
 
-[node name="SK_Veh_Sports_04_Door_R" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="3" unique_id=314836194]
+[node name="SK_Veh_Sports_04_Door_R" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="3" unique_id=1497516782]
 material_override = SubResource("StandardMaterial3D_nn00d")
 
-[node name="SK_Veh_Sports_04_Bonnet_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="5" unique_id=1726574329]
+[node name="SK_Veh_Sports_04_Bonnet_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="5" unique_id=1206829533]
 material_override = SubResource("StandardMaterial3D_oy6xi")
 
-[node name="SK_Veh_Sports_04_Fenders_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="6" unique_id=1461569150]
+[node name="SK_Veh_Sports_04_Fenders_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="6" unique_id=651516818]
 material_override = SubResource("StandardMaterial3D_a43ws")
 
-[node name="SK_Veh_Sports_04_Front_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="7" unique_id=205871798]
+[node name="SK_Veh_Sports_04_Front_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="7" unique_id=1775615844]
 material_override = SubResource("StandardMaterial3D_aoymy")
 
-[node name="SK_Veh_Sports_04_Rear_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="8" unique_id=781694028]
+[node name="SK_Veh_Sports_04_Rear_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="8" unique_id=497577643]
 material_override = SubResource("StandardMaterial3D_ytdkf")
 
-[node name="SK_Veh_Sports_04_Side_Skirts_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="9" unique_id=890544802]
+[node name="SK_Veh_Sports_04_Side_Skirts_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="9" unique_id=199251016]
 material_override = SubResource("StandardMaterial3D_0a21m")
+
+[node name="Node3D" parent="." unique_id=1015435118 instance=ExtResource("43_jt61w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -56.30237, -0.03783846, -64.52904)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1124315456]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=479451999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.24176, 0, -12.363522)
+shape = SubResource("BoxShape3D_jt61w")
 
 [editable path="SK_Veh_Preset_Sports_04"]

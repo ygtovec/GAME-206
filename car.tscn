@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://c8hlcc2bjg4q7"]
+
+[ext_resource type="Script" uid="uid://c7f3k4viymwh2" path="res://car_controller.gd" id="1_k61xc"]
+[ext_resource type="PackedScene" uid="uid://cs6ex6x1wt67x" path="res://Asset/SourceFiles/FBX/Veh/SK_Veh_Preset_Sports_04.fbx" id="1_uoj53"]
+[ext_resource type="Texture2D" uid="uid://difrw2dk86vc" path="res://Asset/SourceFiles/Textures/Vehicles/PolygonStreetRacer_Veh_Tex_01_Race_Purple.png" id="2_k61xc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_06lh1"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_td361"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_72krn"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v0hk8"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mjudg"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lpol0"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u5era"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uhg3g"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tssvf"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2s4w4"]
+albedo_texture = ExtResource("2_k61xc")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6urck"]
+size = Vector3(1.9260864, 1, 4.993469)
+
+[node name="Node3D" type="VehicleBody3D" unique_id=1015435118 node_paths=PackedStringArray("wheel_rl", "wheel_rr")]
+script = ExtResource("1_k61xc")
+wheel_rl = NodePath("Bl")
+wheel_rr = NodePath("Br")
+
+[node name="SK_Veh_Preset_Sports_04" parent="." unique_id=1926190919 instance=ExtResource("1_uoj53")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3069992, 0, 0.08182144)
+
+[node name="SK_Veh_Preset_Sports_04" parent="SK_Veh_Preset_Sports_04" index="0" unique_id=397266926]
+material_override = SubResource("StandardMaterial3D_06lh1")
+
+[node name="SK_Veh_Sports_04_Boot_01" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="1" unique_id=859673458]
+material_override = SubResource("StandardMaterial3D_td361")
+
+[node name="SK_Veh_Sports_04_Spoiler_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Boot_01" index="0" unique_id=419165077]
+material_override = SubResource("StandardMaterial3D_72krn")
+
+[node name="SK_Veh_Sports_04_Door_L" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="2" unique_id=1089134546]
+material_override = SubResource("StandardMaterial3D_v0hk8")
+
+[node name="SK_Veh_Sports_04_Door_R" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="3" unique_id=1497516782]
+material_override = SubResource("StandardMaterial3D_mjudg")
+
+[node name="SK_Veh_Sports_04_Bonnet_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="5" unique_id=1206829533]
+material_override = SubResource("StandardMaterial3D_lpol0")
+
+[node name="SK_Veh_Sports_04_Fenders_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="6" unique_id=651516818]
+material_override = SubResource("StandardMaterial3D_u5era")
+
+[node name="SK_Veh_Sports_04_Front_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="7" unique_id=1775615844]
+material_override = SubResource("StandardMaterial3D_uhg3g")
+
+[node name="SK_Veh_Sports_04_Rear_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="8" unique_id=497577643]
+material_override = SubResource("StandardMaterial3D_tssvf")
+
+[node name="SK_Veh_Sports_04_Side_Skirts_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="9" unique_id=199251016]
+material_override = SubResource("StandardMaterial3D_2s4w4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=28786919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2741394, 0.6416547, 0.12057495)
+shape = SubResource("BoxShape3D_6urck")
+
+[node name="Fr" type="VehicleWheel3D" parent="." unique_id=1751724247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7015322, 0.33319563, 1.5434026)
+use_as_steering = true
+wheel_radius = 0.35
+
+[node name="Fl" type="VehicleWheel3D" parent="." unique_id=1777897310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3331854, 0.36860383, 1.5568218)
+use_as_steering = true
+wheel_radius = 0.35
+
+[node name="Br" type="VehicleWheel3D" parent="." unique_id=1095241941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6745135, 0.3259073, -1.3320484)
+use_as_traction = true
+wheel_radius = 0.35
+
+[node name="Bl" type="VehicleWheel3D" parent="." unique_id=2141624268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2860751, 0.33775735, -1.3224597)
+use_as_traction = true
+wheel_radius = 0.35
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=575276669]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1920137182]
+transform = Transform3D(1, 0, 0, 0, 0.93969256, 0.3420201, 0, -0.3420201, 0.93969256, 0, 0.79963994, -2.1969926)
+spring_length = 7.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1227537555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4211226, 2.2756176, -4.086211)
+current = true
+
+[editable path="SK_Veh_Preset_Sports_04"]
