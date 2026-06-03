@@ -33187,7 +33187,6 @@ libraries/ = SubResource("AnimationLibrary_uymtw")
 transform = Transform3D(-0.060142603, 0, -0.9981898, 0, 1, 0, 0.9981898, 0, -0.060142603, 64.34359, -0.03783846, -108.69206)
 
 [node name="engel" type="Node3D" parent="." unique_id=319938293]
-visible = false
 
 [node name="StaticBody3D" type="StaticBody3D" parent="engel" unique_id=1124315456 groups=["Road"]]
 
@@ -33360,7 +33359,7 @@ shape = SubResource("BoxShape3D_v8qla")
 transform = Transform3D(-6.758804e-08, 0, 40.36083, 0, 2.079121, 0, -1.5462341, 0, -1.7642278e-06, 151.38676, 1.4547853, -23.882706)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="engel/CollisionWall17" unique_id=362264732]
-transform = Transform3D(0.9999998, 0, 1.1368684e-13, 0, 1, 0, -1.110223e-16, 0, 0.54904985, 0, 0, -0.15331745)
+transform = Transform3D(0.9999998, 0, 1.7053026e-13, 0, 1, 0, -1.110223e-16, 0, 0.54904985, 0, 0, -0.20596433)
 mesh = SubResource("BoxMesh_jt61w")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="engel/CollisionWall17" unique_id=1112503508]
@@ -33444,6 +33443,7 @@ shape = SubResource("BoxShape3D_v8qla")
 transform = Transform3D(-7.348135e-07, 0, 7.4511676, 0, 3.1483383, 0, -16.810572, 0, -3.2570088e-07, 152.40031, 1.4547853, -14.295006)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="engel/CollisionWall35" unique_id=1649221694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, -7.1054274e-15, 0, 1, 0, 0, -0.22098923)
 mesh = SubResource("BoxMesh_jt61w")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="engel/CollisionWall35" unique_id=1290425148]
