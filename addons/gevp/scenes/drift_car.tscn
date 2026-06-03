@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bdsu7gfn7pu3w" path="res://addons/gevp/scripts/vehicle.gd" id="1_ulp2h"]
 [ext_resource type="Script" uid="uid://qy1vhauhjnq4" path="res://addons/gevp/scripts/wheel.gd" id="2_cgxu0"]
 [ext_resource type="PackedScene" uid="uid://cs6ex6x1wt67x" path="res://Asset/SourceFiles/FBX/Veh/SK_Veh_Preset_Sports_04.fbx" id="3_y4c1b"]
-[ext_resource type="Texture2D" uid="uid://04vapbompgcy" path="res://Asset/SourceFiles/Textures/Vehicles/PolygonStreetRacer_Veh_Tex_15_Paint_Drip.png" id="4_y4c1b"]
+[ext_resource type="Texture2D" uid="uid://difrw2dk86vc" path="res://Asset/SourceFiles/Textures/Vehicles/PolygonStreetRacer_Veh_Tex_01_Race_Purple.png" id="4_7th32"]
 
 [sub_resource type="Curve" id="Curve_bt7kc"]
 _data = [Vector2(0, 0.494505), 0.0, 2.04495, 0, 0, Vector2(0.767241, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.758242), -2.03956, 0.0, 0, 0]
@@ -238,56 +238,35 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_viyu6")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7th32"]
-albedo_texture = ExtResource("4_y4c1b")
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v7211"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cmtah"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_804j0"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a1lf1"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cm10l"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nbjot"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uhgb0"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sxuge"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oo8fd"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rmaub"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdbhl"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i44i8"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_01r5u"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8qqax"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sr6ie"]
-albedo_texture = ExtResource("4_y4c1b")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ejsei"]
-albedo_texture = ExtResource("4_y4c1b")
+albedo_texture = ExtResource("4_7th32")
 
 [node name="VehicleRigidBody" type="RigidBody3D" unique_id=346637901 node_paths=PackedStringArray("front_left_wheel", "front_right_wheel", "rear_left_wheel", "rear_right_wheel")]
 script = ExtResource("1_ulp2h")
@@ -400,55 +379,34 @@ mesh = SubResource("ArrayMesh_jt4oq")
 [node name="SK_Veh_Preset_Sports_04" parent="." unique_id=1926190919 instance=ExtResource("3_y4c1b")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.3069992, -0.3912922, 0.08182144)
 
-[node name="SK_Veh_Preset_Sports_04" parent="SK_Veh_Preset_Sports_04" index="0" unique_id=2079834812]
-material_override = SubResource("StandardMaterial3D_7th32")
-
-[node name="SK_Veh_Sports_04_Glass" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="0" unique_id=250621029]
+[node name="SK_Veh_Preset_Sports_04" parent="SK_Veh_Preset_Sports_04" index="0" unique_id=397266926]
 material_override = SubResource("StandardMaterial3D_v7211")
 
-[node name="SK_Veh_Sports_04_Boot_01" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="1" unique_id=1801827153]
+[node name="SK_Veh_Sports_04_Boot_01" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="1" unique_id=859673458]
 material_override = SubResource("StandardMaterial3D_cmtah")
 
-[node name="SK_Veh_Sports_04_Spoiler_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Boot_01" index="0" unique_id=477377302]
+[node name="SK_Veh_Sports_04_Spoiler_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Boot_01" index="0" unique_id=419165077]
 material_override = SubResource("StandardMaterial3D_804j0")
 
-[node name="SK_Veh_Sports_04_Door_L" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="2" unique_id=1003321935]
+[node name="SK_Veh_Sports_04_Door_L" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="2" unique_id=1089134546]
 material_override = SubResource("StandardMaterial3D_a1lf1")
 
-[node name="SK_Veh_Sports_04_Door_L_Glass" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Door_L" index="0" unique_id=1459883562]
+[node name="SK_Veh_Sports_04_Door_R" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="3" unique_id=1497516782]
 material_override = SubResource("StandardMaterial3D_cm10l")
 
-[node name="SK_Veh_Sports_04_Door_R" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="3" unique_id=1787456799]
+[node name="SK_Veh_Sports_04_Bonnet_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="5" unique_id=1206829533]
 material_override = SubResource("StandardMaterial3D_nbjot")
 
-[node name="SK_Veh_Sports_04_Door_R_Glass" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04/SK_Veh_Sports_04_Door_R" index="0" unique_id=1032535621]
+[node name="SK_Veh_Sports_04_Fenders_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="6" unique_id=651516818]
 material_override = SubResource("StandardMaterial3D_uhgb0")
 
-[node name="SK_Veh_Sports_04_Bonnet_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="5" unique_id=1410053303]
+[node name="SK_Veh_Sports_04_Front_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="7" unique_id=1775615844]
 material_override = SubResource("StandardMaterial3D_sxuge")
 
-[node name="SK_Veh_Sports_04_Fenders_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="6" unique_id=623006532]
+[node name="SK_Veh_Sports_04_Rear_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="8" unique_id=497577643]
 material_override = SubResource("StandardMaterial3D_oo8fd")
 
-[node name="SK_Veh_Sports_04_Front_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="7" unique_id=739650595]
+[node name="SK_Veh_Sports_04_Side_Skirts_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="9" unique_id=199251016]
 material_override = SubResource("StandardMaterial3D_rmaub")
-
-[node name="SK_Veh_Sports_04_Rear_Bumper_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="8" unique_id=1821674372]
-material_override = SubResource("StandardMaterial3D_vdbhl")
-
-[node name="SK_Veh_Sports_04_Side_Skirts_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="9" unique_id=176848352]
-material_override = SubResource("StandardMaterial3D_i44i8")
-
-[node name="SK_Veh_Sports_04_Speedometer_03" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="17" unique_id=406634991]
-material_override = SubResource("StandardMaterial3D_01r5u")
-
-[node name="SK_Veh_Sports_04_Wheel_rr" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="22" unique_id=42580290]
-material_override = SubResource("StandardMaterial3D_8qqax")
-
-[node name="SK_Veh_Sports_04_Speedometer_04" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="25" unique_id=93813071]
-material_override = SubResource("StandardMaterial3D_sr6ie")
-
-[node name="SK_Veh_Sports_04_Speedometer_Scifi_02" parent="SK_Veh_Preset_Sports_04/SK_Veh_Preset_Sports_04" index="26" unique_id=1350724915]
-material_override = SubResource("StandardMaterial3D_ejsei")
 
 [editable path="SK_Veh_Preset_Sports_04"]
