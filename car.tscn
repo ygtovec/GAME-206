@@ -5,7 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://b2hlchrj4h2b7" path="res://addons/gevp/scenes/engine_sound.tscn" id="4_tssvf"]
 [ext_resource type="PackedScene" uid="uid://h6vdpba71kpr" path="res://addons/gevp/scenes/smoke_effect.tscn" id="5_2s4w4"]
 [ext_resource type="Script" uid="uid://7dmcf577wtc4" path="res://addons/gevp/scripts/gui.gd" id="6_6urck"]
+[ext_resource type="Texture2D" uid="uid://1ceflc78u51h" path="res://Asset/rectangle.png" id="6_v0hk8"]
 [ext_resource type="Script" uid="uid://ddrpjyr0qlmjn" path="res://addons/gevp/scripts/camera.gd" id="7_pc2p3"]
+[ext_resource type="Texture2D" uid="uid://dwsc7kkb8ymqr" path="res://Asset/speedometer1.png" id="7_tssvf"]
+[ext_resource type="Texture2D" uid="uid://c6j5o3fic7gs0" path="res://Asset/needlelong1.png" id="8_2s4w4"]
+[ext_resource type="Texture2D" uid="uid://cr0yh0u0khh0m" path="res://Asset/pointershaft1.png" id="9_6urck"]
+[ext_resource type="Texture2D" uid="uid://cf1urh2rjmxk7" path="res://Asset/tachometer2.png" id="10_pc2p3"]
 
 [node name="ArcadeDemo" type="Node3D" unique_id=1139812851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5052538, 0)
@@ -43,13 +48,65 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Speed" type="Label" parent="GUI/VBoxContainer" unique_id=1449183238]
+visible = false
 layout_mode = 2
 
 [node name="RPM" type="Label" parent="GUI/VBoxContainer" unique_id=2101842162]
+visible = false
 layout_mode = 2
 
-[node name="Gear" type="Label" parent="GUI/VBoxContainer" unique_id=2052911381]
-layout_mode = 2
+[node name="Rectangle" type="Sprite2D" parent="GUI/VBoxContainer" unique_id=339470021]
+position = Vector2(879.00006, 1012.00006)
+scale = Vector2(0.2579998, 0.29899475)
+texture = ExtResource("6_v0hk8")
+
+[node name="Gear" type="Label" parent="GUI/VBoxContainer/Rectangle" unique_id=2052911381]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -306.2013
+offset_top = -367.89938
+offset_right = -18.178833
+offset_bottom = -6.3017273
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 240
+
+[node name="Speedometer1" type="Sprite2D" parent="GUI/VBoxContainer" unique_id=1860843524]
+position = Vector2(696.00006, 974)
+scale = Vector2(0.18961284, 0.1893696)
+texture = ExtResource("7_tssvf")
+
+[node name="Pointershaft" type="Sprite2D" parent="GUI/VBoxContainer/Speedometer1" unique_id=969139878]
+z_index = 16
+position = Vector2(-0.00017929077, -5.280739)
+texture = ExtResource("9_6urck")
+
+[node name="Needlelong1" type="Sprite2D" parent="GUI/VBoxContainer/Speedometer1/Pointershaft" unique_id=1250908458]
+z_index = -1
+position = Vector2(0.98876953, -240.93164)
+scale = Vector2(0.6054166, 0.76798195)
+texture = ExtResource("8_2s4w4")
+
+[node name="Tachometer2" type="Sprite2D" parent="GUI/VBoxContainer" unique_id=2073164346]
+position = Vector2(1074.0001, 968)
+scale = Vector2(0.26302722, 0.2667494)
+texture = ExtResource("10_pc2p3")
+
+[node name="Pointershaft1" type="Sprite2D" parent="GUI/VBoxContainer/Tachometer2" unique_id=1426376802]
+z_index = 1
+position = Vector2(3.8017578, -7.4978027)
+scale = Vector2(0.7291295, 0.71895736)
+texture = ExtResource("9_6urck")
+
+[node name="Needlelong1" type="Sprite2D" parent="GUI/VBoxContainer/Tachometer2/Pointershaft1" unique_id=499443921]
+z_index = -1
+position = Vector2(-5.2143555, -228.62305)
+rotation = -3.1415925
+scale = Vector2(0.5255369, -0.8316286)
+texture = ExtResource("8_2s4w4")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1995753919 node_paths=PackedStringArray("follow_this")]
 transform = Transform3D(1, 0, 0, 0, 0.989776, 0.142629, 0, -0.142629, 0.989776, 4.05282, 4.72172, 5.80061)
