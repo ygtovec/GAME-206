@@ -25,6 +25,8 @@
 [ext_resource type="Texture2D" uid="uid://subfpj2cah2l" path="res://Asset/SourceFiles/Textures/Ships/PolygonStreetRacer_Ship_Texture_01.png" id="23_uy3go"]
 [ext_resource type="Texture2D" uid="uid://bmu1jwkamnlc1" path="res://Asset/SourceFiles/Textures/PolygonStreetRacer_Texture_02_A.png" id="24_gngx1"]
 [ext_resource type="PackedScene" uid="uid://c8hlcc2bjg4q7" path="res://car.tscn" id="43_jt61w"]
+[ext_resource type="PackedScene" path="res://fuel_pickup.tscn" id="44_fuel"]
+[ext_resource type="PackedScene" path="res://coin_pickup.tscn" id="45_coin"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_he5vq"]
 resource_name = "Mat_PolygonStreetRacer_01_A"
@@ -33017,6 +33019,12 @@ libraries/ = SubResource("AnimationLibrary_uymtw")
 
 [node name="Node3D" parent="." unique_id=1015435118 instance=ExtResource("43_jt61w")]
 transform = Transform3D(-0.060142603, 0, -0.9981898, 0, 1, 0, 0.9981898, 0, -0.060142603, 64.34359, -0.03783846, -108.69206)
+
+[node name="FuelPickup" parent="." unique_id=1897326500 instance=ExtResource("44_fuel")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 72, 1, -108.69206)
+
+[node name="CoinPickup" parent="." unique_id=736912436 instance=ExtResource("45_coin")]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 76, 1, -108.69206)
 
 [node name="engel" type="Node3D" parent="." unique_id=319938293]
 visible = false
