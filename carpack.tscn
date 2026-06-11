@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://5xtnj88tnbbg"]
+
+[ext_resource type="PackedScene" uid="uid://byd025i4584no" path="res://Asset/carpack.glb" id="1_0gw4y"]
+
+[node name="carpack" unique_id=69409791 instance=ExtResource("1_0gw4y")]
+
+[node name="T8" parent="." index="215" unique_id=289310847]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_001" parent="." index="216" unique_id=2134295383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_002" parent="." index="217" unique_id=2010996077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_004" parent="." index="218" unique_id=247285436]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_005" parent="." index="219" unique_id=247387248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_006" parent="." index="220" unique_id=182987857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_007" parent="." index="221" unique_id=1038226902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_008" parent="." index="222" unique_id=679858129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_009" parent="." index="223" unique_id=845127348]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_010" parent="." index="224" unique_id=270701754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_011" parent="." index="225" unique_id=2039415269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_012" parent="." index="226" unique_id=1228338434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_013" parent="." index="227" unique_id=2012750211]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_020" parent="." index="228" unique_id=589504650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_025" parent="." index="229" unique_id=433044352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_026" parent="." index="230" unique_id=197843240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_027" parent="." index="231" unique_id=1408401700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
+
+[node name="T8_028" parent="." index="232" unique_id=516885225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.994926, 0.973235, 6)
