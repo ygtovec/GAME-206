@@ -1,8 +1,15 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://crbrxku8wqwat"]
 
-[ext_resource type="Script" path="res://main_menu.gd" id="1_menu_script"]
+[ext_resource type="Script" uid="uid://c6dcgbtelc1bo" path="res://main_menu.gd" id="1_menu_script"]
+[ext_resource type="Texture2D" uid="uid://xc7ekuqnv61c" path="res://Asset/menu_bg.jpg" id="2_7vrkn"]
 
-[node name="MainMenu" type="Control"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
+bg_color = Color(0.17254902, 0.17254902, 0.17254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.17254902, 0.17254902, 0.17254902, 0.9411765)
+
+[node name="MainMenu" type="Control" unique_id=653630244]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +18,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_menu_script")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="ColorRect" parent="." unique_id=1606115340]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,7 +27,15 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.08, 0.09, 0.1, 1)
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="TextureRect" type="TextureRect" parent="Background" unique_id=1811011639]
+layout_mode = 0
+offset_right = 2224.0
+offset_bottom = 1155.0
+texture = ExtResource("2_7vrkn")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1551556930]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,19 +43,23 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MenuButtons" type="VBoxContainer" parent="CenterContainer"]
+[node name="MenuButtons" type="VBoxContainer" parent="CenterContainer" unique_id=645117119]
 layout_mode = 2
 theme_override_constants/separation = 16
 alignment = 1
 
-[node name="StartButton" type="Button" parent="CenterContainer/MenuButtons"]
+[node name="StartButton" type="Button" parent="CenterContainer/MenuButtons" unique_id=1166685327]
 custom_minimum_size = Vector2(240, 56)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_fu7sn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jix8l")
 text = "Start"
 
-[node name="ExitButton" type="Button" parent="CenterContainer/MenuButtons"]
+[node name="ExitButton" type="Button" parent="CenterContainer/MenuButtons" unique_id=552654968]
 custom_minimum_size = Vector2(240, 56)
 layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_fu7sn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jix8l")
 text = "Exit"
 
 [connection signal="pressed" from="CenterContainer/MenuButtons/StartButton" to="." method="_on_start_button_pressed"]
